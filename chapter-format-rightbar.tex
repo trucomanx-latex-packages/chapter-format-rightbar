@@ -37,11 +37,11 @@ TitleFontSize=30,
 PreTitleColor=green,
 PreTitleFontSize=80,
 BarWidth=2cm,
-BarTopColor=blue!15,
-BarBottomColor=blue!10,
+BarTopColor=blue!25,
+BarBottomColor=red!15,
 BarTextColor=white,
 BarTextFontSize=30,
-BarTextOffset=1cm,
+BarTextOffset=1cm
 ]{chapter-format-rightbar}
 \usepackage{lipsum}
 \usepackage{comment}
@@ -130,12 +130,16 @@ The next code generates a chapter format like the used in this document.
 
 \begin{lstlisting}[style=mystyle]
 \usepackage[
-RuleTickness=1.5pt,
 TitleColor=red,
+TitleFontSize=30,
 PreTitleColor=green,
-PreTitleWidth=4cm,
-PreTitleFontsize=80,
-RuleColor=blue
+PreTitleFontSize=80,
+BarWidth=2cm,
+BarTopColor=blue!25,
+BarBottomColor=red!15,
+BarTextColor=white,
+BarTextFontSize=30,
+BarTextOffset=1cm
 ]
 {chapter-format-rightbar}
 \end{lstlisting}

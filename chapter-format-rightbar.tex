@@ -41,7 +41,8 @@ BarTopColor=blue!25,
 BarBottomColor=red!15,
 BarTextColor=white,
 BarTextFontSize=30,
-BarTextOffset=1cm
+BarTextOffset=1cm,
+AfterSpace=-1ex
 ]{chapter-format-rightbar}
 \usepackage{lipsum}
 \usepackage{comment}
@@ -95,7 +96,9 @@ then, put the \texttt{chapter-format-rightbar.sty} file in the directory.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Install and compile when we use a custom path}
 If we put the \texttt{chapter-format-rightbar.sty} style file in the path \texttt{/path/of/styles}.
-Then, we need follow the next steps to compile the \texttt{maincode.tex} main tex file that use the \verb|\usepackage{chapter-format-rightbar}| code.
+Then, we need follow the next steps to compile the \texttt{maincode.tex} 
+main tex file that use the\\
+\verb|\usepackage{chapter-format-rightbar}| code.
 \begin{lstlisting}[style=mystyle]
 export TEXINPUTS=/path/of/styles:$TEXINPUTS
 pdflatex maincode
@@ -139,7 +142,8 @@ BarTopColor=blue!25,
 BarBottomColor=red!15,
 BarTextColor=white,
 BarTextFontSize=30,
-BarTextOffset=1cm
+BarTextOffset=1cm,
+AfterSpace=-1ex
 ]
 {chapter-format-rightbar}
 \end{lstlisting}

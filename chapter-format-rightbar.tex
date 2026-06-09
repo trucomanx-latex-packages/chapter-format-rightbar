@@ -1,6 +1,7 @@
 \documentclass[a4paper,10pt]{book}
 \usepackage[utf8]{inputenc}
 
+\usepackage{graphicx}
 \usepackage{listings}
 \usepackage{xcolor}
 
@@ -32,22 +33,21 @@
 
 
 \usepackage[
-TitleColor=red,
+TitleColor=black,
 TitleFontSize=30,
-PreTitleColor=green,
+PreTitleColor=black!50!white,
 PreTitleFontSize=80,
 BarWidth=2cm,
-BarTopColor=blue!25,
-BarBottomColor=red!15,
-BarTextColor=white,
-BarTextFontSize=30,
-BarTextOffset=1cm,
-AfterSpace=-1ex
+BarTopColor=red!50!black,
+BarBottomColor=red!15!black,
+BarObjXOffset=1cm,
+BarObjYOffset=10cm,
+AfterSpace=-1ex,
+BarObj={}
 ]{chapter-format-rightbar}
 \usepackage{lipsum}
 \usepackage{comment}
 \usepackage[margin=25mm]{geometry}
-\usepackage{graphicx}
 \usepackage{mdframed}
 \usepackage{wrapfig}
 
@@ -140,10 +140,10 @@ PreTitleFontSize=80,
 BarWidth=2cm,
 BarTopColor=blue!25,
 BarBottomColor=red!15,
-BarTextColor=white,
-BarTextFontSize=30,
-BarTextOffset=1cm,
-AfterSpace=-1ex
+BarObjXOffset=1cm,
+BarObjYOffset=10cm,
+AfterSpace=-1ex,
+BarObj={}
 ]
 {chapter-format-rightbar}
 \end{lstlisting}
@@ -151,6 +151,7 @@ AfterSpace=-1ex
 %%
 In the next pages will be showed the results of the next code.
 \begin{lstlisting}[style=mystyle]
+\SetChapterFormatRightBarObj{\includegraphics[width=1.5cm]{github.eps}}
 \chapter{Title example of chapter with number}
 The \lipsum[1][1-4]
 \section{First title section}
@@ -158,6 +159,7 @@ The \lipsum[1-2]
 \section{Second title section}
 The \lipsum[1-2]
 
+\SetChapterFormatRightBarObj{\color{white}\Huge$*$}
 \chapter*{Title example of chapter without number}
 \addcontentsline{toc}{chapter}{Title example of chapter without number}
 The \lipsum[1][1-4]
@@ -171,6 +173,8 @@ The \lipsum[1-2]
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\SetChapterFormatRightBarObj{\includegraphics[width=1.5cm]{github.eps}}
+
 \chapter{Title example of chapter with number}
 The \lipsum[1][1-4]
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -183,6 +187,8 @@ The \lipsum[1-2]
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\SetChapterFormatRightBarObj{\color{white}\Huge$*$}
+
 \chapter*{Title example of chapter without number}
 \addcontentsline{toc}{chapter}{Title example of chapter without number}
 The \lipsum[1][1-4]
